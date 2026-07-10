@@ -1,0 +1,11 @@
+name: hover-card
+org: shadcn-spex
+version: 0.1.0
+description: "Behavioral contract for the shadcn/ui Hover Card: delayed hover/focus open-close, Escape and outside-press dismissal, data-state/data-side attributes, and popover-token styling."
+license: MIT
+repository: https://github.com/shadcn-spex/hover-card
+languages: [en]
+reference:
+  typescript:
+    agent: Claude Code
+    model: claude-fable-5
